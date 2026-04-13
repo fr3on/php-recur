@@ -1,0 +1,37 @@
+{
+    "name": "fr3on/php-recur",
+    "description": "A modern PHP 8.4+ library for recurring date/time rules (iCal RRULE).",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Ahmed Mardi",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">=8.4"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5",
+        "phpstan/phpstan": "^2.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Fr3on\\Recur\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Fr3on\\Recur\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "analyse": "phpstan analyse --level 9 src",
+        "cs:fix": "php-cs-fixer fix src tests"
+    },
+    "suggest": {
+        "nesbot/carbon": "For Carbon interop with date/time objects."
+    }
+}

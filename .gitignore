@@ -1,0 +1,8 @@
+/vendor/
+/composer.phar
+/.phpunit.result.cache
+/.phpstan.cache/
+/.idea/
+/.vscode/
+.DS_Store
+phpstan-baseline.neon
